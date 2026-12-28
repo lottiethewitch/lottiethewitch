@@ -22,7 +22,8 @@ Former android dev. fledgling embedded eng.
 - ricing my desktop, always.
 - asahi nixos conversion for my macbook thats getting slow thank u apple
 
-**Use your brain! You only get one ✨**=
+**Use your brain! You only get one ✨**
+
 All of us were born with a "chatgpt" or "claude" in our heads and in the heads of other living, breathing humans. LLMs are an amazing tool they can sort data incredibly well and find patterns faster than a human. HOWEVER - they are not a general purpose tool let alone "alive"; do not let Sam Altman or Dario Brando make intelligence a ["A utility like electricity"](https://www.businessinsider.com/sam-altman-ai-utility-electricity-water-openai-2026-3)
 *gets off my soap box* 
 <!--
