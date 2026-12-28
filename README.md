@@ -11,7 +11,7 @@ Former android dev. fledgling embedded eng.
 
 ## Current stuff i use: 
 - EDITOR: Neovim w/ Nixvim implementation. vscode whenever im too tired to deal w neovim
-- NOTES: Obsidian
+- NOTES: Obsidian// learning emacs+org
 - NIXOS MACHINES: Gen1 Thinkpad (mettaton) + Desktop (neo) + M1 Macbook Pro (spamton).
 - LLM: Whatever I can run on my graphics card lol you think i'd willingly pay for stackoverflow copy+paste; also google overview sometimes because im lazy 
 - SERVER: proxmox server so i can watch my stories.
