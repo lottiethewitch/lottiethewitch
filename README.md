@@ -24,7 +24,9 @@ Former android dev. fledgling embedded eng.
 
 **Use your brain! You only get one ✨**
 
-All of us were born with a "chatgpt" or "claude" in our heads and in the heads of other living, breathing humans. LLMs are an amazing tool they can sort data incredibly well and find patterns faster than a human. HOWEVER - they are not a general purpose tool let alone "alive"; do not let Sam Altman or Dario Brando make intelligence a ["A utility like electricity"](https://www.businessinsider.com/sam-altman-ai-utility-electricity-water-openai-2026-3)
+All of us were born with a "chatgpt" or "claude" in our heads and in the heads of other living, breathing humans. LLMs are an amazing tool - they can sort data incredibly well and are very useful at a wide subset of technical tasks.
+
+HOWEVER - they are not a general purpose tool or actual "AI" - let alone "alive"; do not let Sam Altman or Dario Brando make intelligence a ["A utility like electricity"](https://www.businessinsider.com/sam-altman-ai-utility-electricity-water-openai-2026-3)
 *gets off my soap box* 
 <!--
 **lottiethewitch/lottiethewitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
